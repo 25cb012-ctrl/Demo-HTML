@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Sample Web Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      color: #222;
+      margin: 0;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    main {
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 30px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+    }
+    h1 { color: #1769aa; }
+    button {
+      padding: 10px 18px;
+      border: 0;
+      border-radius: 6px;
+      background: #1769aa;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover { background: #0f4f83; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Welcome to My Web Page!</h1>
+    <p>This is a simple sample HTML page.</p>
+    <p>HTML gives a webpage its structure, and CSS makes it look better.</p>
+    <button onclick="showMessage()">Click Me</button>
+  </main>
+
+  <script>
+    function showMessage() {
+      alert("Hello! Your HTML page is working.");
+    }
+  </script>
+</body>
+</html>
